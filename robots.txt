@@ -1,4 +1,0 @@
-# Replace the example hostname with the live website domain before deployment.
-User-agent: *
-Allow: /
-Sitemap: https://your-domain.example/sitemap.xml
