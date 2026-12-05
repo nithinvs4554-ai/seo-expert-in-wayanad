@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://your-domain.example with the live canonical domain before deployment. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-domain.example/</loc></url>
+  <url><loc>https://your-domain.example/seo-offer.html</loc></url>
+  <url><loc>https://your-domain.example/blog/local-seo-wayanad-business.html</loc></url>
+  <url><loc>https://your-domain.example/blog/google-business-profile-wayanad.html</loc></url>
+  <url><loc>https://your-domain.example/blog/seo-for-wayanad-resorts.html</loc></url>
+  <url><loc>https://your-domain.example/blog/on-page-seo-checklist.html</loc></url>
+  <url><loc>https://your-domain.example/blog/technical-seo-checklist.html</loc></url>
+</urlset>
